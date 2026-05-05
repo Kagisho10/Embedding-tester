@@ -1,0 +1,91 @@
+{
+  "source": "documents/cake_making_test.pdf",
+  "chunk_size": 900,
+  "overlap": 150,
+  "section_count": 8,
+  "chunk_count": 8,
+  "sections": [
+    {
+      "source": "documents/cake_making_test.pdf",
+      "location": "page 1",
+      "text": "How to Make Cake"
+    },
+    {
+      "source": "documents/cake_making_test.pdf",
+      "location": "page 1, image 1 OCR",
+      "text": "Text extracted from an image by OCR: How to Make Cake V A CLAS SIC VANILLA CAKE SIMPLE INGREDIENTS TIMELESS FLAVOR MADE To CELEBRATE"
+    },
+    {
+      "source": "documents/cake_making_test.pdf",
+      "location": "page 2 OCR",
+      "text": "Text extracted from an image by OCR: CAKE INGREDIENTS 2 cups Flour 1cup Sugar 3 Eggs TCUP 1/2 cup Butter 1cup Milk 2 tsp Baking Powder"
+    },
+    {
+      "source": "documents/cake_making_test.pdf",
+      "location": "page 2, image 1 OCR",
+      "text": "Text extracted from an image by OCR: CAKE INGREDIENTS 2 cups Flour 1cup Sugar 3 Eggs 1CUP 3/4 1/2 1/4 1/2 cup Butter 1cup Milk 2 tsp Baking Powder"
+    },
+    {
+      "source": "documents/cake_making_test.pdf",
+      "location": "page 3 OCR",
+      "text": "Text extracted from an image by OCR: 1 Step 1: Cream 2 Step 2: Add Eggs 3 Step 3: Mix Flour"
+    },
+    {
+      "source": "documents/cake_making_test.pdf",
+      "location": "page 3, image 1 OCR",
+      "text": "Text extracted from an image by OCR: 1 Step 1: Cream 2 Step 2: Add Eggs 3 Step 3: Mix Flour"
+    },
+    {
+      "source": "documents/cake_making_test.pdf",
+      "location": "page 4 OCR",
+      "text": "Text extracted from an image by OCR: Step 7 Bake the Cake Bake at 350PF (175*C) Min SEC Bake for 30-35 minutes SEC START STOP"
+    },
+    {
+      "source": "documents/cake_making_test.pdf",
+      "location": "page 4, image 1 OCR",
+      "text": "Text extracted from an image by OCR: An Step Bake the Cake Bake at 350PF (1758C) MIN SEC Bake for 30-35 minutes min SEC START STOP"
+    }
+  ],
+  "chunks": [
+    {
+      "source": "documents/cake_making_test.pdf",
+      "location": "page 1, chunk 1",
+      "text": "How to Make Cake"
+    },
+    {
+      "source": "documents/cake_making_test.pdf",
+      "location": "page 1, image 1 OCR, chunk 1",
+      "text": "Text extracted from an image by OCR: How to Make Cake V A CLAS SIC VANILLA CAKE SIMPLE INGREDIENTS TIMELESS FLAVOR MADE To CELEBRATE"
+    },
+    {
+      "source": "documents/cake_making_test.pdf",
+      "location": "page 2 OCR, chunk 1",
+      "text": "Text extracted from an image by OCR: CAKE INGREDIENTS 2 cups Flour 1cup Sugar 3 Eggs TCUP 1/2 cup Butter 1cup Milk 2 tsp Baking Powder"
+    },
+    {
+      "source": "documents/cake_making_test.pdf",
+      "location": "page 2, image 1 OCR, chunk 1",
+      "text": "Text extracted from an image by OCR: CAKE INGREDIENTS 2 cups Flour 1cup Sugar 3 Eggs 1CUP 3/4 1/2 1/4 1/2 cup Butter 1cup Milk 2 tsp Baking Powder"
+    },
+    {
+      "source": "documents/cake_making_test.pdf",
+      "location": "page 3 OCR, chunk 1",
+      "text": "Text extracted from an image by OCR: 1 Step 1: Cream 2 Step 2: Add Eggs 3 Step 3: Mix Flour"
+    },
+    {
+      "source": "documents/cake_making_test.pdf",
+      "location": "page 3, image 1 OCR, chunk 1",
+      "text": "Text extracted from an image by OCR: 1 Step 1: Cream 2 Step 2: Add Eggs 3 Step 3: Mix Flour"
+    },
+    {
+      "source": "documents/cake_making_test.pdf",
+      "location": "page 4 OCR, chunk 1",
+      "text": "Text extracted from an image by OCR: Step 7 Bake the Cake Bake at 350PF (175*C) Min SEC Bake for 30-35 minutes SEC START STOP"
+    },
+    {
+      "source": "documents/cake_making_test.pdf",
+      "location": "page 4, image 1 OCR, chunk 1",
+      "text": "Text extracted from an image by OCR: An Step Bake the Cake Bake at 350PF (1758C) MIN SEC Bake for 30-35 minutes min SEC START STOP"
+    }
+  ]
+}
